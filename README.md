@@ -2,8 +2,7 @@
 
 Data engineer moving into AI engineering. I focus on reliable data pipelines and LLM systems that are measured: evals, guardrails, and cost.
 
-<!-- TODO: location -->
-<!-- TODO: LinkedIn URL -->
+London / Paris · [LinkedIn](https://www.linkedin.com/in/angelinalok)
 
 ## Featured projects
 
